@@ -1,1 +1,46 @@
+# Environment
 .env
+.env.local
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Data (large files)
+data/raw/*.csv
+data/raw/*.pdf
+data/processed/*.db
+data/vectorstore/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & Results
+*.log
+logs/
+evaluation_results.json
+
+# Test
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Streamlit
+.streamlit/secrets.toml
